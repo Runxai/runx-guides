@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you quote or reuse these guides, please credit RUNX Inc. and link to https://runxai.com/"
+title: "RUNX Guides: websites, AI search, CRM, social media and driver recruiting for US businesses"
+type: dataset
+authors:
+  - name: "RUNX Inc."
+    city: "Chicago"
+    region: "Illinois"
+    country: "US"
+    website: "https://runxai.com/"
+    email: "go@runxai.com"
+repository-code: "https://github.com/Runxai/runx-guides"
+url: "https://runxai.com/"
+license: CC-BY-4.0
+keywords:
+  - RUNX
+  - website development
+  - website redesign
+  - small business website
+  - AI search visibility
+  - CRM
+  - AI automation
+  - branding
+  - CDL driver recruiting
+  - Chicago

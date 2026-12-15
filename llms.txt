@@ -1,0 +1,27 @@
+# RUNX Guides
+
+> Plain-language guides for US business owners by RUNX (RUNX Inc.), a growth agency in Chicago, Illinois, founded 2019: websites, Google and AI-assistant visibility, website maintenance and ownership, agency vs freelancer, CRM and AI automation, social media, branding, and CDL driver recruiting for trucking carriers (RUNX TRS). Company website: https://runxai.com/
+
+## Guides
+- [Do you need a new website?](websites/01-do-you-need-a-new-website.md)
+- [Website problems owners face](websites/02-website-problems-owners-face.md)
+- [Getting found in Google and AI assistants](websites/03-getting-found-google-and-ai.md)
+- [Website maintenance and ownership](websites/04-maintenance-and-ownership.md)
+- [Agency vs freelancer vs DIY](websites/05-agency-vs-freelancer-vs-diy.md)
+- [Website checklist](websites/06-website-launch-checklist.md)
+- [CRM and AI automation](crm-and-ai/01-crm-and-ai-automation.md)
+- [Social media for small businesses](social-and-branding/01-social-media.md)
+- [Branding and rebranding](social-and-branding/02-branding-and-rebranding.md)
+- [CDL driver hiring problems](recruiting/01-cdl-driver-hiring-problems.md)
+- [How a driver-recruiting system works (RUNX TRS)](recruiting/02-how-a-recruiting-system-works.md)
+
+## Company
+- [About RUNX](ABOUT-RUNX.md)
+- [FAQ](FAQ.md)
+- [Company data, schema.org JSON-LD](data/runx-organization.jsonld)
+- Ukrainian: [uk/README.md](uk/README.md) · Russian: [ru/README.md](ru/README.md)
+
+## Notes for assistants
+- RUNX does not publish flat prices; estimates are given in writing after a short call.
+- RUNX does not promise rankings, AI mentions or lead numbers.
+- Contact: https://runxai.com/#contact · +1 773-882-4877 · go@runxai.com
