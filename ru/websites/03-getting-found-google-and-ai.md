@@ -1,5 +1,7 @@
 # Как бизнес находят в Google, на картах и в ИИ-ассистентах (ChatGPT, Gemini, Claude, Perplexity)
 
+> Оригинал статьи на runxai.com: [https://runxai.com/ru/guides/getting-found-google-and-ai/](https://runxai.com/ru/guides/getting-found-google-and-ai/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Гайд RUNX · [RUNX Inc.](https://runxai.com/), Чикаго, Иллинойс*
 
 **Коротко:** поисковики и ИИ-ассистенты могут рекомендовать только тот бизнес, который они могут прочитать и

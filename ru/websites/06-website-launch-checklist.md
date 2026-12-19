@@ -1,5 +1,7 @@
 # Чек-лист сайта для владельца бизнеса: до заказа, перед запуском и после
 
+> Оригинал статьи на runxai.com: [https://runxai.com/ru/guides/website-launch-checklist/](https://runxai.com/ru/guides/website-launch-checklist/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Гайд RUNX · [RUNX Inc.](https://runxai.com/), Чикаго, Иллинойс*
 
 Короткий список, который владелец может пройти без технических знаний.

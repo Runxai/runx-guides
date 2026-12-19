@@ -1,5 +1,7 @@
 # Що таке система найму водіїв CDL (і як працює RUNX TRS)
 
+> Оригінал статті на runxai.com: [https://runxai.com/uk/guides/driver-recruiting-system/](https://runxai.com/uk/guides/driver-recruiting-system/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Посібник RUNX TRS · [RUNX Inc.](https://runxai.com/), Чикаго, штат Іллінойс · [trs.runxai.com](https://trs.runxai.com/)*
 
 Система найму — це все, що відбувається між «водій побачив ваше оголошення» і «водій уже в рейсі»:

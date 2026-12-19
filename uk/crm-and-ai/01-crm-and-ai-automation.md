@@ -1,5 +1,7 @@
 # CRM і автоматизація зі ШІ для малого бізнесу: що допомагає, а що йде не так
 
+> Оригінал статті на runxai.com: [https://runxai.com/uk/guides/crm-and-ai-automation/](https://runxai.com/uk/guides/crm-and-ai-automation/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Посібник RUNX · [RUNX Inc.](https://runxai.com/), Чикаго, штат Іллінойс*
 
 **Коротка відповідь:** CRM окупається, коли кожна заявка потрапляє в одне місце, має відповідального і наступний крок.

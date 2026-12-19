@@ -1,5 +1,7 @@
 # Нужен ли вам новый сайт? Признаки, мифы и честный ответ
 
+> Оригинал статьи на runxai.com: [https://runxai.com/ru/guides/do-you-need-a-new-website/](https://runxai.com/ru/guides/do-you-need-a-new-website/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Гайд RUNX для владельцев бизнеса в США · [RUNX Inc.](https://runxai.com/), Чикаго, Иллинойс*
 
 **Коротко:** новый сайт нужен не потому, что старый «устарел». Он нужен, когда текущий сайт перестаёт

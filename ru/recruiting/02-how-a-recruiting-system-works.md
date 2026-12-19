@@ -1,5 +1,7 @@
 # Что такое система найма водителей (и как работает RUNX TRS)
 
+> Оригинал статьи на runxai.com: [https://runxai.com/ru/guides/driver-recruiting-system/](https://runxai.com/ru/guides/driver-recruiting-system/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Гайд RUNX TRS · [RUNX Inc.](https://runxai.com/), Чикаго, Иллинойс · [trs.runxai.com](https://trs.runxai.com/)*
 
 Система найма — это всё, что происходит между «водитель увидел ваше объявление» и «водитель вышел в рейс»:

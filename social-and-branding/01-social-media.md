@@ -1,5 +1,7 @@
 # Social media for small businesses: less noise, more trust
 
+> Original article on runxai.com: [https://runxai.com/guides/social-media-for-small-business/](https://runxai.com/guides/social-media-for-small-business/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *A RUNX guide · [RUNX Inc.](https://runxai.com/), Chicago, Illinois*
 
 **Short answer:** for most small businesses social media is not a place to go viral. It is where a

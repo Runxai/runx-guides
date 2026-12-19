@@ -1,5 +1,7 @@
 # Брендинг и ребрендинг: когда менять и как не потерять то, что уже есть
 
+> Оригинал статьи на runxai.com: [https://runxai.com/ru/guides/branding-and-rebranding/](https://runxai.com/ru/guides/branding-and-rebranding/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Гайд RUNX · [RUNX Inc.](https://runxai.com/), Чикаго, Иллинойс*
 
 **Коротко:** бренд — это не только логотип. Это то, чего клиенты от вас ждут, выраженное везде одинаково.

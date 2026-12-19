@@ -1,5 +1,7 @@
 # CDL driver hiring: the problems US carriers face
 
+> Original article on runxai.com: [https://runxai.com/guides/cdl-driver-hiring-problems/](https://runxai.com/guides/cdl-driver-hiring-problems/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *A RUNX TRS guide · [RUNX Inc.](https://runxai.com/), Chicago, Illinois · [trs.runxai.com](https://trs.runxai.com/)*
 
 **Short answer:** most small and mid-size carriers do not lose drivers because nobody applies. They lose

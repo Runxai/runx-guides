@@ -1,5 +1,7 @@
 # CRM и автоматизация на ИИ для малого бизнеса: что помогает и что идёт не так
 
+> Оригинал статьи на runxai.com: [https://runxai.com/ru/guides/crm-and-ai-automation/](https://runxai.com/ru/guides/crm-and-ai-automation/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Гайд RUNX · [RUNX Inc.](https://runxai.com/), Чикаго, Иллинойс*
 
 **Коротко:** CRM окупается, когда каждая заявка попадает в одно место, у неё есть ответственный и следующий шаг.

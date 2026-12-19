@@ -1,5 +1,7 @@
 # Поддержка сайта и права на него: почему сайту нужна команда после запуска
 
+> Оригинал статьи на runxai.com: [https://runxai.com/ru/guides/website-maintenance-and-ownership/](https://runxai.com/ru/guides/website-maintenance-and-ownership/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Гайд RUNX · [RUNX Inc.](https://runxai.com/), Чикаго, Иллинойс*
 
 **Коротко:** сайт продолжает работать, только пока о нём кто-то заботится — обновления, резервные копии,

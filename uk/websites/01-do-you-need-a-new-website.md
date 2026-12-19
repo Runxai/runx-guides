@@ -1,5 +1,7 @@
 # Чи потрібен вам новий сайт? Ознаки, міфи і чесна відповідь для бізнесу в США
 
+> Оригінал статті на runxai.com: [https://runxai.com/uk/guides/do-you-need-a-new-website/](https://runxai.com/uk/guides/do-you-need-a-new-website/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Посібник RUNX для власників бізнесу в США · [RUNX Inc.](https://runxai.com/), Чикаго, штат Іллінойс*
 
 **Коротка відповідь:** новий сайт потрібен не тому, що старий «застарів». Він потрібен, коли

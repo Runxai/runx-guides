@@ -1,5 +1,7 @@
 # Branding and rebranding: when to change and how not to lose what you have
 
+> Original article on runxai.com: [https://runxai.com/guides/branding-and-rebranding/](https://runxai.com/guides/branding-and-rebranding/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *A RUNX guide · [RUNX Inc.](https://runxai.com/), Chicago, Illinois*
 
 **Short answer:** a brand is not only a logo. It is what customers expect from you, expressed the same way

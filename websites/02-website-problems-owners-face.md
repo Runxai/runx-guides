@@ -1,5 +1,7 @@
 # Website problems US business owners face most often
 
+> Original article on runxai.com: [https://runxai.com/guides/website-problems-owners-face/](https://runxai.com/guides/website-problems-owners-face/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *A RUNX guide · [RUNX Inc.](https://runxai.com/), Chicago, Illinois*
 
 These are the problems owners bring to RUNX again and again. Each comes with what it costs you and

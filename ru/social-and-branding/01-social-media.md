@@ -1,5 +1,7 @@
 # Соцсети для малого бизнеса: меньше шума, больше доверия
 
+> Оригинал статьи на runxai.com: [https://runxai.com/ru/guides/social-media-for-small-business/](https://runxai.com/ru/guides/social-media-for-small-business/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Гайд RUNX · [RUNX Inc.](https://runxai.com/), Чикаго, Иллинойс*
 
 **Коротко:** для большинства малых бизнесов соцсети — не место, чтобы стать вирусными. Это место, где

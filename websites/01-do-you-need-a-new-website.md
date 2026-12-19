@@ -1,5 +1,7 @@
 # Do you need a new website? Signs, myths and the honest answer
 
+> Original article on runxai.com: [https://runxai.com/guides/do-you-need-a-new-website/](https://runxai.com/guides/do-you-need-a-new-website/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *A RUNX guide for business owners in the USA · [RUNX Inc.](https://runxai.com/), Chicago, Illinois*
 
 **Short answer:** you do not need a new website because the old one is "old". You need one when the

@@ -1,5 +1,7 @@
 # Конструктор, фрилансер или агентство: кому заказать создание сайта для бизнеса
 
+> Оригинал статьи на runxai.com: [https://runxai.com/ru/guides/agency-vs-freelancer-vs-diy/](https://runxai.com/ru/guides/agency-vs-freelancer-vs-diy/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Гайд RUNX · [RUNX Inc.](https://runxai.com/), Чикаго, Иллинойс*
 
 Единственно правильного ответа нет. Каждый вариант подходит для своего этапа развития бизнеса.

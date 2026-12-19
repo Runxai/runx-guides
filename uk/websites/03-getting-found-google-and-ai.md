@@ -1,5 +1,7 @@
 # Як вас знаходять: Google, карти та ШІ-асистенти (ChatGPT, Gemini, Claude, Perplexity)
 
+> Оригінал статті на runxai.com: [https://runxai.com/uk/guides/getting-found-google-and-ai/](https://runxai.com/uk/guides/getting-found-google-and-ai/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Посібник RUNX · [RUNX Inc.](https://runxai.com/), Чикаго, штат Іллінойс*
 
 **Коротка відповідь:** пошукові системи і ШІ-асистенти можуть рекомендувати лише той бізнес, який вони здатні прочитати і

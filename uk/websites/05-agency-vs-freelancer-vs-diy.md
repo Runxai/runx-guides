@@ -1,5 +1,7 @@
 # Конструктор, фрилансер чи агенція: як обрати, хто робитиме сайт для вашого бізнесу
 
+> Оригінал статті на runxai.com: [https://runxai.com/uk/guides/agency-vs-freelancer-vs-diy/](https://runxai.com/uk/guides/agency-vs-freelancer-vs-diy/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Посібник RUNX · [RUNX Inc.](https://runxai.com/), Чикаго, штат Іллінойс*
 
 Єдиної правильної відповіді немає. Кожен варіант пасує до свого етапу розвитку бізнесу.

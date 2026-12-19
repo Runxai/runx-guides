@@ -1,5 +1,7 @@
 # Website checklist for business owners: before, during and after launch
 
+> Original article on runxai.com: [https://runxai.com/guides/website-launch-checklist/](https://runxai.com/guides/website-launch-checklist/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *A RUNX guide · [RUNX Inc.](https://runxai.com/), Chicago, Illinois*
 
 A short list an owner can go through without technical knowledge.

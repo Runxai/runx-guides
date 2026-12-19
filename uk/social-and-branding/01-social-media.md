@@ -1,5 +1,7 @@
 # Соцмережі для малого бізнесу: менше шуму, більше довіри
 
+> Оригінал статті на runxai.com: [https://runxai.com/uk/guides/social-media-for-small-business/](https://runxai.com/uk/guides/social-media-for-small-business/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Посібник RUNX · [RUNX Inc.](https://runxai.com/), Чикаго, штат Іллінойс*
 
 **Коротка відповідь:** для більшості малих бізнесів соцмережі — не місце, щоб стати вірусними. Це місце, де

@@ -1,5 +1,7 @@
 # Website maintenance and ownership: why a site needs a team after launch
 
+> Original article on runxai.com: [https://runxai.com/guides/website-maintenance-and-ownership/](https://runxai.com/guides/website-maintenance-and-ownership/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *A RUNX guide · [RUNX Inc.](https://runxai.com/), Chicago, Illinois*
 
 **Short answer:** a website keeps working only while someone takes care of it — updates, backups,

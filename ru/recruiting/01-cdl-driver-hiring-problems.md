@@ -1,5 +1,7 @@
 # Найм водителей CDL: с какими проблемами сталкиваются траковые компании в США
 
+> Оригинал статьи на runxai.com: [https://runxai.com/ru/guides/cdl-driver-hiring-problems/](https://runxai.com/ru/guides/cdl-driver-hiring-problems/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Гайд RUNX TRS · [RUNX Inc.](https://runxai.com/), Чикаго, Иллинойс · [trs.runxai.com](https://trs.runxai.com/)*
 
 **Коротко:** большинство малых и средних перевозчиков теряют водителей не потому, что никто не откликается. Они теряют

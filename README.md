@@ -7,6 +7,8 @@ hire CDL drivers.
 
 🇺🇸 English (this page) · 🇺🇦 [Українська](uk/README.md) · [Русский](ru/README.md)
 
+Also on the RUNX website: **https://runxai.com/guides/** (EN) · [/uk/guides/](https://runxai.com/uk/guides/) · [/ru/guides/](https://runxai.com/ru/guides/)
+
 ## Who this is for
 
 Owners and managers of service companies, clinics, law offices, contractors, schools, shops and trucking carriers

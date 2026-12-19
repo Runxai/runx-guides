@@ -1,5 +1,7 @@
 # Getting found: Google, maps and AI assistants (ChatGPT, Gemini, Claude, Perplexity)
 
+> Original article on runxai.com: [https://runxai.com/guides/getting-found-google-and-ai/](https://runxai.com/guides/getting-found-google-and-ai/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *A RUNX guide · [RUNX Inc.](https://runxai.com/), Chicago, Illinois*
 
 **Short answer:** search engines and AI assistants can only recommend a business they can read and

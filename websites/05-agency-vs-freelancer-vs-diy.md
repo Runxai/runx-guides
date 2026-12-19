@@ -1,5 +1,7 @@
 # DIY builder, freelancer or agency: how to choose who builds your website
 
+> Original article on runxai.com: [https://runxai.com/guides/agency-vs-freelancer-vs-diy/](https://runxai.com/guides/agency-vs-freelancer-vs-diy/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *A RUNX guide · [RUNX Inc.](https://runxai.com/), Chicago, Illinois*
 
 There is no single right answer. Each option fits a different stage of a business.

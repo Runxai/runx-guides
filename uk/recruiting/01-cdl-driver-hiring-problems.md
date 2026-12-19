@@ -1,5 +1,7 @@
 # Найм водіїв CDL: проблеми, з якими стикаються вантажні перевізники в США
 
+> Оригінал статті на runxai.com: [https://runxai.com/uk/guides/cdl-driver-hiring-problems/](https://runxai.com/uk/guides/cdl-driver-hiring-problems/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *Посібник RUNX TRS · [RUNX Inc.](https://runxai.com/), Чикаго, штат Іллінойс · [trs.runxai.com](https://trs.runxai.com/)*
 
 **Коротка відповідь:** більшість малих і середніх перевізників втрачають водіїв не тому, що ніхто не подає заявок. Вони

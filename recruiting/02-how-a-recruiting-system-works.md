@@ -1,5 +1,7 @@
 # What a driver-recruiting system is (and how RUNX TRS works)
 
+> Original article on runxai.com: [https://runxai.com/guides/driver-recruiting-system/](https://runxai.com/guides/driver-recruiting-system/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *A RUNX TRS guide · [RUNX Inc.](https://runxai.com/), Chicago, Illinois · [trs.runxai.com](https://trs.runxai.com/)*
 
 A recruiting system is everything between "a driver saw your ad" and "the driver is on the road":

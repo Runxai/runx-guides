@@ -1,5 +1,7 @@
 # CRM and AI automation for small businesses: what helps and what goes wrong
 
+> Original article on runxai.com: [https://runxai.com/guides/crm-and-ai-automation/](https://runxai.com/guides/crm-and-ai-automation/) · Oleksandr Skopetskyi, Founder & CEO, RUNX
+
 *A RUNX guide · [RUNX Inc.](https://runxai.com/), Chicago, Illinois*
 
 **Short answer:** a CRM pays off when every request lands in one place, has an owner and a next step.
